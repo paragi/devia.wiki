@@ -8,9 +8,9 @@ made for linux compatible platform, including debian, Raspberry-PI, Ubuntu and t
 
 ## Supported devices:
 
-  [HID USB]
-  [One-wire]
-  [SysFS] generic sysfs 
+* [HID USB]
+* [One-wire]
+* [SysFS] generic sysfs 
 
 
 
